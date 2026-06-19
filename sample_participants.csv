@@ -1,0 +1,11 @@
+Participant_ID,Name,Age,Gender,BMI,Enrollment_Date,Study_Group,Systolic_BP
+P001,Ravi Kumar,34,Male,24.5,2025-01-15,Control,120
+P002,Priya Singh,29,Female,22.1,2025-02-10,Intervention,115
+P003,Arjun Patel,,Male,27.8,2025-03-05,Control,130
+P004,Neha Sharma,45,Female,31.2,2025-13-20,Intervention,140
+P005,Vikram Rao,150,Male,26.4,2025-04-12,Control,125
+P006,Anita Das,38,F,18.9,2025-02-30,Intervention,118
+P007,Kiran Reddy,42,Unknown,55.0,2025-05-01,Treatment,300
+P003,Arjun Patel,37,Male,27.8,2025-03-05,Control,130
+P008,Sunita Gupta,31,Female,,2025-06-10,Intervention,110
+P009,Rahul Verma,-5,Male,23.0,2025-07-15,Control,80
